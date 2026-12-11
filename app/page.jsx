@@ -669,7 +669,7 @@ export default function Home() {
                           <a className="seller-card" href="https://wa.me/554290025083" target="_blank" rel="noopener noreferrer">
                               <div className="seller-icon"><i className="fa-brands fa-whatsapp"></i></div>
                               <div>
-                                  <h3>Leticia Bonfleur</h3>
+                                  <h3>Lidiane</h3>
                                   <p>(42) 9002-5083</p>
                               </div><i className="fa-solid fa-arrow-right seller-arrow"></i>
                           </a>
@@ -690,7 +690,7 @@ export default function Home() {
                           <a className="seller-card" href="https://wa.me/554288661836" target="_blank" rel="noopener noreferrer">
                               <div className="seller-icon"><i className="fa-brands fa-whatsapp"></i></div>
                               <div>
-                                  <h3>Gabrielle</h3>
+                                  <h3>Eduardo</h3>
                                   <p>(42) 8866-1836</p>
                               </div><i className="fa-solid fa-arrow-right seller-arrow"></i>
                           </a>
